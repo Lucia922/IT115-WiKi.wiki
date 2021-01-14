@@ -1,4 +1,4 @@
-# Project Name: IT 115 (A2) - Build a wiki As a Team 3 
+# Project Name: IT 115 (A2) - Build a wiki as a team 3 
 
 ## Description
 ```ruby
