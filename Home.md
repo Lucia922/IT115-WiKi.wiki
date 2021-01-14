@@ -1,6 +1,6 @@
 # Project Name: IT 115 (A2) - Build a wiki as a team 3 
 
-## Description
+>*Description*
 
 ```ruby
 
@@ -14,7 +14,7 @@
 
 ```
 
-## Table of Contents
+>*Table of Contents*
 
 ```ruby
 
@@ -29,7 +29,7 @@
 
 ```
 
-## Epilogue
+>*Epilogue*
 
 ```ruby
 
