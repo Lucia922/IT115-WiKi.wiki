@@ -6,7 +6,7 @@
 
 
 
-A section to describe about our wiki
+A section to describe our wiki
 
 
 
@@ -36,7 +36,7 @@ A section to describe about our wiki
 
 
 
-A section to conclude or comments about our wiki
+A section to conclude or comments our wiki
 
 
 
