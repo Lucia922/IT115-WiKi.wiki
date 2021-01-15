@@ -1,3 +1,3 @@
-## Topic of Page
+## Coming soon...
 
 [Home](https://github.com/Lucia922/IT115-WiKi/wiki)
