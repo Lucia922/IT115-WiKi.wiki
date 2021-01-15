@@ -27,7 +27,7 @@
 
 [3. Diego's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Diego's-Page)
 
-[4. Jinhee's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Topic)
+[4. Jinhee's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Page)
 
 [5. Yuqiang's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
 
