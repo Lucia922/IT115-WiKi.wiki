@@ -1,6 +1,6 @@
 # Project Name: IT 115 (A2) - Place a Name of Project
 
-## Description 
+## Prologue  
 
 ```
 
