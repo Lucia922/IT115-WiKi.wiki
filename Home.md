@@ -20,7 +20,7 @@ A section describing our wiki
 ```ruby
 
 
-1. Coming soon [Dana's](https://github.com/Lucia922/IT115-WiKi/wiki/Dana-Kat-Sager's-Topic)
+1. Coming soon
 2. Coming soon
 3. Coming soon
 4. Coming soon
