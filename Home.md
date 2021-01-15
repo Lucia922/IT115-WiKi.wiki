@@ -1,4 +1,4 @@
-# Project Name: IT 115 (A2) - Place a Name of Project 
+# Project Name: IT 115 (A2) - Place a Name of Project [🔗](https://github.com/Lucia922/IT115-WiKi/wiki)
 
 ## Prologue  
 
