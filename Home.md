@@ -25,7 +25,7 @@
 
 [2. David's Page](https://github.com/Lucia922/IT115-WiKi/wiki/David's-Page)
 
-[3. Diego's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Diego's-Topic)
+[3. Diego's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Diego's-Page)
 
 [4. Jinhee's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Topic)
 
