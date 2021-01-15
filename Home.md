@@ -21,7 +21,7 @@
 
 
 
-[1. Dana's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
+[1. Dana's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Topic)
 
 [2. David's Page](https://github.com/Lucia922/IT115-WiKi/wiki/David's-Page)
 
