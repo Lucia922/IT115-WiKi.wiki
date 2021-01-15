@@ -6,9 +6,8 @@
 
 
 
+
 A section describing our wiki 
-
-
 
 
 
@@ -38,8 +37,8 @@ A section describing our wiki
 
 
 
-A section concluding or commenting our wiki
 
+A section concluding or commenting our wiki
 
 
 
