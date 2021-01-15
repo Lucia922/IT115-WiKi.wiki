@@ -17,20 +17,24 @@ A section describing our wiki
 
 ## Table of Contents 
 
-```
 
 
 
-1. Dana's Page
+
+[1. Dana's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
+
 2. David's Page
+
 3. Diego's Page
+
 4. Jinhee's Page
+
 5. Yuqiang's Page
 
 
 
 
-```
+
 ## Epilogue 
 
 ```
