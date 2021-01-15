@@ -15,7 +15,7 @@ A section describing our wiki
 
 ```
 
-## Table of Contents  
+## Table of Contents  [link](https://github.com/Lucia922/IT115-WiKi/wiki/Table-of-Contents)
 
 ```ruby
 
