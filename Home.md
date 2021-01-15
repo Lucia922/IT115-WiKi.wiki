@@ -1,12 +1,12 @@
-# Project Name: IT 115 (A2) - Build a wiki as a team 3 
+# Project Name: IT 115 (A2) - Place a Name of Project
 
->*Description*
+## Description 
 
-```ruby
-
-
+```
 
 
+
+A section to describe about our wiki
 
 
 
@@ -14,7 +14,7 @@
 
 ```
 
->*Table of Contents*
+## Table of Contents
 
 ```ruby
 
@@ -24,18 +24,19 @@
 3. Coming soon
 4. Coming soon
 5. Coming soon
+6. Coming soon
 
 
 
 ```
 
->*Epilogue*
+## Epilogue 
 
-```ruby
-
-
+```
 
 
+
+A section to conclude or comments about our wiki
 
 
 
