@@ -1,1 +1,3 @@
 ## Topic of name
+
+[Home](https://github.com/Lucia922/IT115-WiKi/wiki)
