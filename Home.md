@@ -23,7 +23,7 @@
 
 [1. Dana's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
 
-[2. David's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/David's-Page)
+[2. AI and Jobs (David)](https://github.com/Lucia922/IT115-WiKi/wiki/David's-Page)
 
 [3. Diego's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Diego's-Page)
 
