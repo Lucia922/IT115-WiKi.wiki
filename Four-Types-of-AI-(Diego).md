@@ -13,7 +13,7 @@ Arend Hintze, an assistant professor of integrative biology and computer science
 3.  Theory of mind: Theory of mind is a psychological term. When applied to AI, it means that the system would have the social intelligence to understand emotions. This type of AI will be able to infer human intentions and predict behavior, a necessary skill for AI systems to become integral members of human teams.
 4.  Self-awareness: In this category, AI systems have a sense of self, which gives them consciousness. Machines with self-awareness understand their own current state. This type of AI does not yet exist.
 
-![Four Types](https://blogs.bmc.com/wp-content/uploads/2020/06/four-types-ai.png)
+![Four Types](https://cdn.ttgtmedia.com/rms/onlineImages/enterpriseai-evolution_of_ai-f.png)
 
 [Source](https://searchenterpriseai.techtarget.com/definition/AI-Artificial-Intelligence)
 
@@ -21,8 +21,10 @@ Arend Hintze, an assistant professor of integrative biology and computer science
 
   We are currently perfecting the second type of AI known as Limited memory.  The third and fourth types only exist in theory. Actually, Some people believe we have hit a wall regarding AI development because it is expected to take a long time before theory of mind becomes an actual thing. 
 
-The next two stages of AI will change the world forever. In the distant future, computers will be able to comprehend human feelings and reasoning, but most importantly computers will be self-aware.
+The next two stages of AI will change the world forever. In the distant future, computers will be able to comprehend human feelings and reasoning, but most importantly computers will be self-aware. 
 
 
+
+![4 types of AI](https://blogs.bmc.com/wp-content/uploads/2020/06/four-types-ai.png)
 
 
