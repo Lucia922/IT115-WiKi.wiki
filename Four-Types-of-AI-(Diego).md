@@ -27,4 +27,7 @@ The next two stages of AI will change the world forever. In the distant future, 
 
 ![4 types of AI](https://blogs.bmc.com/wp-content/uploads/2020/06/four-types-ai.png)
 
+***
+
+
 
