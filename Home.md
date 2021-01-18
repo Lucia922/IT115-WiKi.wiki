@@ -33,6 +33,10 @@
 
 
 
+![AI](https://www.enterpriseai.news/wp-content/uploads/2019/06/robot-deep-learning-machine-learning-AI-automation-shutterstock_1154457493-370x290.jpg)
+
+
+
 
 
 ## Epilogue 
