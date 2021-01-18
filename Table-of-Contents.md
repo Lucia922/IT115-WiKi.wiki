@@ -1,6 +1,6 @@
 [1. Dana's Page](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
 
-2.
+[2. David's Page](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
 
 3.
 
