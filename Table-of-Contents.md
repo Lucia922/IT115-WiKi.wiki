@@ -7,3 +7,5 @@
 [4. Jinhee's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Page)
 
 [5. Yuqiang's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
+
+![Robot](https://www.enterpriseai.news/wp-content/uploads/2019/06/robot-deep-learning-machine-learning-AI-automation-shutterstock_1154457493-370x290.jpg)
