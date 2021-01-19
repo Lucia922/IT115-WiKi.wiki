@@ -20,10 +20,9 @@ Arend Hintze, an assistant professor of integrative biology and computer science
 
 ***
 
-  We are currently perfecting the second type of AI known as Limited memory.  The third and fourth types only exist in theory. Actually, Some people believe we have hit a wall regarding AI development because it is expected to take a long time before theory of mind becomes an actual thing. 
+  We are currently perfecting the second type of AI known as Limited memory.  The third and fourth types only exist in theory because there are not machines with that power. Actually, some believe we have hit a wall regarding AI development because it is expected to take a long time before theory of mind becomes an actual thing. 
 
-The next two stages of AI will change the world forever. In the distant future, computers will be able to comprehend human feelings and reasoning, but most importantly computers will be self-aware. 
-
+The next two stages of AI will change the world forever because machines will be more intelligent than men. In the distant future, computers will be able to comprehend human feelings and reasoning, but most importantly computers will be self-aware. 
 
 
 ![4 types of AI](https://blogs.bmc.com/wp-content/uploads/2020/06/four-types-ai.png)
