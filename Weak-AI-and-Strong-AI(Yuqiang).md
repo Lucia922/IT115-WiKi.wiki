@@ -12,3 +12,6 @@ Weak AI, also known as narrow AI, focuses on performing a specific task, such as
 Strong AI only exists today as a theoretical concept versus a tangible reality.For now, many people use the Turing test to evaluate intelligence of an AI system.
 Weak AI only focuses on one specific task. In our daily life, such as siri, self-driving cars and virtual assistants are kinds of Weak AI. 
 
+##### Work Cite
+Education, Ibm Cloud. “Strong AI.” IBM, 18 Sept. 2020, www.ibm.com/cloud/learn/strong-ai.
+
