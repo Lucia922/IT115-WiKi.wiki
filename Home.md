@@ -31,7 +31,7 @@
 
 [3. Diego's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Diego's-Page)
 
-[4. Jinhee's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Page)
+[4. Top 9 Ethical Issues in Artificial Intelligence (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Page)
 
 [5. Yuqiang's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
 
