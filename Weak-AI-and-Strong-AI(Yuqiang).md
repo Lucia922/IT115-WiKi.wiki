@@ -2,6 +2,6 @@
 
 [Table of Contents](https://github.com/Lucia922/IT115-WiKi/wiki/Table-of-Contents)
 
-## What is strong AI?
+## 1.What is strong AI?
 
-## Strong AI vs. weak AI
+## 2.Strong AI vs. weak AI
