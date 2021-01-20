@@ -9,7 +9,7 @@
 
 ###  [4. Top 9 Ethical Issues in Artificial Intelligence (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-Artificial-Intelligence-(Jinhee))
 
-###  [5. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
+###  [5. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Weak-AI-and-Strong-AI(Yuqiang))
 
 ![Robot](https://www.enterpriseai.news/wp-content/uploads/2019/06/robot-deep-learning-machine-learning-AI-automation-shutterstock_1154457493-370x290.jpg)
 
