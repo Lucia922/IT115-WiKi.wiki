@@ -1,4 +1,4 @@
-
+[Home](https://github.com/Lucia922/IT115-WiKi/wiki)
 ***
 
 ###  [1. Dana's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
