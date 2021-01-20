@@ -7,7 +7,7 @@
 
 ###  [3. Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/Four-Types-of-AI-(Diego))
 
-###  [4. Top 9 Ethical Issues in AI (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-Artificial-Intelligence-(Jinhee))
+###  [4. Top 9 Ethical Issues in AI (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-AI-(Jinhee))
 
 ###  [5. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Weak-AI-and-Strong-AI(Yuqiang))
 
