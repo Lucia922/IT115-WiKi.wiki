@@ -9,3 +9,5 @@
 [5. Yuqiang's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
 
 ![Robot](https://www.enterpriseai.news/wp-content/uploads/2019/06/robot-deep-learning-machine-learning-AI-automation-shutterstock_1154457493-370x290.jpg)
+
+[Source](https://www.enterpriseai.news/2019/08/26/ai-implementation-challenges-a-primer/)
