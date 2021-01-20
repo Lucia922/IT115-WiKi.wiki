@@ -33,7 +33,7 @@
 
 ### [4. Top 9 Ethical Issues in Artificial Intelligence (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-Artificial-Intelligence-(Jinhee))
 
-### [5. Yuqiang's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
+### [5. Weak-AI-and-Strong-AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Weak-AI-and-Strong-AI(Yuqiang))
 
 
 
