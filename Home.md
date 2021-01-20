@@ -29,7 +29,7 @@
 
 ### [2. AI and Jobs (David)](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
 
-### [3. Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/Diego's-Page)
+### [3. Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/Four-Types-of-AI-(Diego))
 
 ### [4. Top 9 Ethical Issues in Artificial Intelligence (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-Artificial-Intelligence-(Jinhee))
 
