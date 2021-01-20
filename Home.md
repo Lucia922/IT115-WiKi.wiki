@@ -2,7 +2,7 @@
 
 ***
 
-## Prologue  
+## Introduction  
 
 >A section describing our wiki 
 
@@ -33,10 +33,7 @@
 
 ***
 
-## Epilogue 
 
->A section concluding or commenting our wiki
-***
 
 
 
