@@ -1,5 +1,7 @@
 # Project Name: IT 115 (A2) - Artificial intelligence [🔗](https://github.com/Lucia922/IT115-WiKi/wiki)
 
+***
+
 ## Prologue  
 
 
@@ -14,6 +16,8 @@
 
 
 
+
+***
 
 ## Table of Contents 
 
@@ -38,12 +42,16 @@
 [Source](https://www.enterpriseai.news/2019/08/26/ai-implementation-challenges-a-primer/)
 
 
+***
+
 
 
 ## Epilogue 
 
 
 
+
+***
 
 
 
