@@ -1,12 +1,15 @@
-[1. Dana's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
 
-[2. AI and Jobs (David)](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
+***
 
-[3. Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/Four-Types-of-AI-(Diego))
+# [1. Dana's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
 
-[4. Jinhee's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Page)
+# [2. AI and Jobs (David)](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
 
-[5. Yuqiang's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
+# [3. Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/Four-Types-of-AI-(Diego))
+
+# [4. Jinhee's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Jinhee's-Page)
+
+# [5. Yuqiang's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Yuqiang's-Page)
 
 ![Robot](https://www.enterpriseai.news/wp-content/uploads/2019/06/robot-deep-learning-machine-learning-AI-automation-shutterstock_1154457493-370x290.jpg)
 
