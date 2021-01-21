@@ -46,6 +46,13 @@ New jobs will be created simply in response to the growing use of AI as well as 
 A [report](https://www.weforum.org/reports/the-future-of-jobs-report-2018) by the World Economic Forum states that automation will displace 75 million jobs but generate 133 million new ones worldwide by 2022.
 
 
+***
+
+
+> ### External Links
+> ###### [Medium.com Artificial Intelligence: The Impact on Employment and the Workforce](https://medium.com/innovation-machine/artificial-intelligence-3c6d80072416)
+
+> ###### [The ‘Oracle of A.I.’: These 4 kinds of jobs won’t be replaced by robots](https://www.cnbc.com/2019/01/14/the-oracle-of-ai-these-kinds-of-jobs-will-not-be-replaced-by-robots-.html)
 
 
 
