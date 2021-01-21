@@ -39,7 +39,7 @@ towards more beneficial behavior. However, in the wrong hands it could prove det
 ### How can we guard against mistakes?
 >If we rely on AI to bring us into a new world of labour, security and efficiency,<br>
 we need to ensure that the machine performs as planned, and that people can't overpower<br>
-to use it for their own ends.
+it to use it for their own ends.
 
 
 ## 5. Racist robots
