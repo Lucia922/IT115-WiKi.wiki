@@ -77,5 +77,9 @@ Will we consider the suffering of "feeling" machines?
 
 
 
+[Source](https://www.weforum.org/agenda/2016/10/top-10-ethical-issues-in-artificial-intelligence/)
+
+
+
 
 
