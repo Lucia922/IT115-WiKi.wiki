@@ -5,7 +5,7 @@
 
 ***
 
-<img width="1191" alt="Screen Shot 2021-01-20 at 3 57 09 PM" src="https://user-images.githubusercontent.com/73498205/105255357-3cb93900-5b38-11eb-91ce-2d278189a422.png">
+<img width="1387" alt="Screen Shot 2021-01-20 at 5 32 37 PM" src="https://user-images.githubusercontent.com/73498205/105264997-996f2080-5b45-11eb-8a11-bbb7ee573f64.png">
 
 *Intelligent machine systems are transforming our lives for the better.<br> 
 As these systems become more capable, our world becomes more efficient and<br> consequently richer.
