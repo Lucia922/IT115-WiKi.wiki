@@ -4,7 +4,7 @@
 
 ## Introduction  
 
->Assignment 2: Build a Wiki as a team<br>
+>Assignment 2: Build a Wiki as a team(3)<br>
 Artificial Intelligence is a topic of our wiki.
 
 ***
