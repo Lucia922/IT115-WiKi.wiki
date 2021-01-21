@@ -4,7 +4,8 @@
 
 ## Introduction  
 
->Artificial Intelligence is a topic of our wiki.
+>Assignment 2: Build a Wiki as a team<br>
+Artificial Intelligence is a topic of our wiki.
 
 ***
 
