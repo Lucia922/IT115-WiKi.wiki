@@ -7,8 +7,8 @@ There are predictions talking about millions of unemployed people in the next de
 In any case, the entire socioeconomic system is entering a phase of accelerating transformation: markets, businesses, education, government, social welfare, and employment models will be severely impacted.
 
 > ###### Contents
-> ###### 1. Jobs at risk
-> ###### 2. Jobs that won't be replaced
+> ###### [1. Jobs at risk](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-%28David%29/_edit#jobs-at-risk)
+> ###### [2. Jobs that won't be replaced](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-%28David%29/_edit#jobs-that-wont-be-replaced)
 
 ## Jobs At Risk
 
@@ -23,12 +23,27 @@ In any case, the entire socioeconomic system is entering a phase of accelerating
 9. Advertising Salespeople
 10. Retail Salespeople
 
+A [McKinsey Global Institute study](https://www.mckinsey.com/featured-insights/gender-equality/the-future-of-women-at-work-transitions-in-the-age-of-automation) shows between 40 million and 160 million women worldwide may need to transition between occupations by 2030, often into higher-skilled roles. Clerical work, done by secretaries, schedulers and bookkeepers, is an area especially susceptible to automation, and 72% of those jobs in advanced economies are held by women.
+
 ## Jobs That Won't Be Replaced
 
-1. Creative jobs
-2. Complex and strategic jobs
-3. Empathetic jobs
-4. New jobs
+### 1. Creative jobs
+
+Artists, scientists, musicians.
+
+### 2. Complex and strategic jobs
+
+Diplomats, economists.
+
+### 3. Empathetic jobs
+
+Teachers, nurses, doctors.
+
+### 4. New jobs
+
+New jobs will be created simply in response to the growing use of AI as well as jobs from newer or unknown technological advances such as renewable energies.
+
+A [report](https://www.weforum.org/reports/the-future-of-jobs-report-2018) by the World Economic Forum states that automation will displace 75 million jobs but generate 133 million new ones worldwide by 2022.
 
 
 
