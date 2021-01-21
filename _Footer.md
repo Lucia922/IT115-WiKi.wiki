@@ -2,4 +2,4 @@
 
 
 
-A section of contact information: ?
+jinheebyoun@gmail.com
