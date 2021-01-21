@@ -4,7 +4,7 @@
 
 ## Introduction  
 
->A section describing our wiki 
+>Artificial Intelligence is a topic of our wiki.
 
 ***
 
