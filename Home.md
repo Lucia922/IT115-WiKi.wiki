@@ -5,7 +5,10 @@
 ## Introduction  
 
 >Assignment 2: Build a Wiki as a team(3)<br>
-Artificial Intelligence is a topic of our wiki.
+Artificial Intelligence (AI) is an area of computer science that emphasizes<br>
+the creation of intelligent machines that work and react like humans.<br> 
+The capability of a machine to imitate the intelligent human behavior.<br> 
+We will talk more about AI on each page.
 
 ***
 
