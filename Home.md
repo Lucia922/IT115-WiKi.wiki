@@ -1,4 +1,4 @@
-# Project Name: IT 115 (A2) - Artificial intelligence [🔗](https://github.com/Lucia922/IT115-WiKi/wiki)
+# Project Name: IT 115 (A2) - Artificial intelligence 
 
 ***
 
