@@ -15,7 +15,8 @@ Team 3 : Dana kat Sager / David Stockwell / Diego Cano / Jinhee Byoun / Tyler Ca
 
 
 
-1.]  ###  AI and Jobs (David)](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
+[### [1. Narrow, General, and Super AI (Dana) ](https://github.com/Lucia922/IT115-WiKi/wiki/Dana's-Page)
+###  AI and Jobs (David)](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
 
 ###  Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/Four-Types-of-AI-(Diego))
 
