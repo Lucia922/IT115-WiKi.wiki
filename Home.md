@@ -14,18 +14,19 @@ Team 3 : Dana kat Sager / David Stockwell / Diego Cano / Jinhee Byoun / Tyler Ca
 ## Table of Contents 
 
 
-### [1. Narrow, General, and Super AI (Dana) ](https://github.com/Lucia922/IT115-WiKi/wiki/Narrow,-General,-and-Super-AI)
-
-
-### [2. AI and Jobs (David) ](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
+### [2. Narrow, General, and Super AI (Dana) ](https://github.com/Lucia922/IT115-WiKi/wiki/Narrow,-General,-and-Super-AI)
 
 ### [3. Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/Four-Types-of-AI-(Diego))
 
-### [4. Top 9 Ethical Issues in AI (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-AI-(Jinhee))
+### [4. AI and Jobs (David) ](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
 
-### [5. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Weak-AI-and-Strong-AI(Yuqiang))
+### [5. Top 9 Ethical Issues in AI (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-AI-(Jinhee))
 
-### [6. Tyler's Topic](https://github.com/Lucia922/IT115-WiKi/wiki/Tyler-Canale's-Page)
+### [6. Can AI be harmful to humankind? (Tyler)](https://github.com/Lucia922/IT115-WiKi/wiki/Tyler-Canale's-Page)
+
+### [7. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Weak-AI-and-Strong-AI(Yuqiang))
+
+
 
 
 ![AI](https://www.enterpriseai.news/wp-content/uploads/2019/06/robot-deep-learning-machine-learning-AI-automation-shutterstock_1154457493-370x290.jpg)
