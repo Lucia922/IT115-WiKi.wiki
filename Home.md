@@ -24,7 +24,7 @@ Team 3 : Dana kat Sager / David Stockwell / Diego Cano / Jinhee Byoun / Tyler Ca
 
 ### [6. Can AI be harmful to humankind? (Tyler)](https://github.com/Lucia922/IT115-WiKi/wiki/6.-Can-AI-be-harmful-to-humankind%3F-(Tyler))
 
-### [7. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Weak-AI-and-Strong-AI(Yuqiang))
+### [7. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/7.-Weak-AI-and-Strong-AI-(Yuqiang))
 
 
 
