@@ -18,7 +18,7 @@ Team 3 : Dana kat Sager / David Stockwell / Diego Cano / Jinhee Byoun / Tyler Ca
 
 ### [3. Four Types of AI (Diego)](https://github.com/Lucia922/IT115-WiKi/wiki/3.-Four-Types-of-AI-(Diego))
 
-### [4. AI and Jobs (David) ](https://github.com/Lucia922/IT115-WiKi/wiki/AI-and-Jobs-(David))
+### [4. AI and Jobs (David) ](https://github.com/Lucia922/IT115-WiKi/wiki/4.-AI-and-Jobs-(David))
 
 ### [5. Top 9 Ethical Issues in AI (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/Top-9-Ethical-Issues-in-AI-(Jinhee))
 
