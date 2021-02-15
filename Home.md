@@ -22,7 +22,7 @@ Team 3 : Dana kat Sager / David Stockwell / Diego Cano / Jinhee Byoun / Tyler Ca
 
 ### [5. Top 9 Ethical Issues in AI (Jinhee)](https://github.com/Lucia922/IT115-WiKi/wiki/5.-Top-9-Ethical-Issues-in-AI-(Jinhee))
 
-### [6. Can AI be harmful to humankind? (Tyler)](https://github.com/Lucia922/IT115-WiKi/wiki/Tyler-Canale's-Page)
+### [6. Can AI be harmful to humankind? (Tyler)](https://github.com/Lucia922/IT115-WiKi/wiki/6.-Can-AI-be-harmful-to-humankind%3F-(Tyler))
 
 ### [7. Weak AI and Strong AI(Yuqiang)](https://github.com/Lucia922/IT115-WiKi/wiki/Weak-AI-and-Strong-AI(Yuqiang))
 
